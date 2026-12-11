@@ -13,7 +13,7 @@
 - Redes de Computadores, Estácio (2018–2021)
 
 ## Experiência
-- Desenvolvimento .NET (2021–2026): APIs REST, Clean Architecture, SQL Server, PostgreSQL e CI/CD
+- Desenvolvimento .NET: APIs REST, Clean Architecture, SQL Server, PostgreSQL e CI/CD
 - Infraestrutura: monitoramento de VMs no Azure, análise de logs e incidentes, Linux e redes
 - Controle de acesso: administração SAP Basis e análise de riscos com SAP GRC
 
