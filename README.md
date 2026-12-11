@@ -1,7 +1,6 @@
 # Edson César Araújo
 
 **Foco em cibersegurança, com experiência em desenvolvimento .NET e infraestrutura.**
-Busco oportunidades em SOC N1 e DevSecOps/AppSec.
 
 *Cybersecurity-focused, with a .NET development and infrastructure background. CompTIA Security+ and Google Cybersecurity certified.*
 
@@ -20,10 +19,6 @@ Busco oportunidades em SOC N1 e DevSecOps/AppSec.
 
 ## Ferramentas
 Wireshark · tcpdump · Suricata · Splunk · Google Chronicle · Linux · Bash · PowerShell · Python · C# · Docker · Azure
-
-## Em andamento
-- Laboratório de redes no VirtualBox: firewall, DNS, proxy, VPN e análise de PCAP
-- Próximo: mini-SOC com Wazuh e Suricata
 
 ## Contato
 [LinkedIn](https://www.linkedin.com/in/edson-cesar-1a5067a7/)
