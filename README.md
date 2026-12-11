@@ -1,9 +1,9 @@
 # Edson César Araújo
 
-**Em transição para cibersegurança, com experiência em desenvolvimento .NET e infraestrutura.**
+**Foco em cibersegurança, com experiência em desenvolvimento .NET e infraestrutura.**
 Busco oportunidades em SOC N1 e DevSecOps/AppSec.
 
-*Former .NET developer moving into cybersecurity. CompTIA Security+ and Google Cybersecurity certified.*
+*Cybersecurity-focused, with a .NET development and infrastructure background. CompTIA Security+ and Google Cybersecurity certified.*
 
 ## Certificações
 - [CompTIA Security+ (SY0-701)](https://cp.certmetrics.com/comptia/en/public/verify/credential/e12666387ee24425811ec82d0413308a)
@@ -13,7 +13,7 @@ Busco oportunidades em SOC N1 e DevSecOps/AppSec.
 - Pós-graduação em Segurança Cibernética com foco em DevOps, UNIFOR (em andamento)
 - Redes de Computadores, Estácio (2018–2021)
 
-## Experiência que levo para segurança
+## Experiência
 - Desenvolvimento .NET (2021–2026): APIs REST, Clean Architecture, SQL Server, PostgreSQL e CI/CD
 - Infraestrutura: monitoramento de VMs no Azure, análise de logs e incidentes, Linux e redes
 - Controle de acesso: administração SAP Basis e análise de riscos com SAP GRC
